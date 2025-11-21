@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DevBeats - Headphone untuk Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/static/css/miniproject1.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <div class="logo">DevBeats</div>
+
+      <ul class="nav-links" role="menubar" aria-label="Navigasi utama">
+        <li role="none"><a role="menuitem" href="#features">Fitur</a></li>
+        <li role="none"><a role="menuitem" href="#pricing">Harga</a></li>
+      </ul>
+
+      <button id="tombol-mode" aria-pressed="false" aria-label="Beralih mode gelap-terang">Light Mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <h1>Fokus Koding<br />Tanpa Gangguan</h1>
+        <p>
+          DevBeats dirancang untuk developer. Kualitas audio premium, peredam bising superior,
+          dan kenyamanan untuk sesi koding maraton Anda.
+        </p>
+        <a class="cta-btn" href="#features">Pesan Sekarang</a>
+      </div>
+
+      <figure class="hero-img" aria-hidden="false">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=2070" alt="Headphone DevBeats di atas meja kayu" />
+        <figcaption class="sr-only">Headphone DevBeats di atas meja kayu</figcaption>
+      </figure>
+    </section>
+
+    <section id="features" class="features">
+      <h2>Fitur Unggulan</h2>
+
+      <div class="features-grid">
+        <article class="feature">
+          <h3>Peredam Bising Aktif</h3>
+          <p>Hilangkan suara bising di sekitarmu dan masuk ke dalam zona fokus dengan teknologi ANC (Active Noise Cancellation) terdepan.</p>
+        </article>
+
+        <article class="feature">
+          <h3>Audio Jernih untuk Lo-Fi</h3>
+          <p>Driver audio Hi-Fi kami dioptimalkan untuk genre musik yang membantu konsentrasi, dari lo-fi beats hingga musik klasik.</p>
+        </article>
+
+        <article class="feature">
+          <h3>Baterai Tahan 40 Jam</h3>
+          <p>Satu kali pengisian daya cukup untuk menemani coding-mu sepanjang minggu. Jangan biarkan baterai habis mengganggu alur kerjamu.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer">
+    <p>© 2025 DevBeats. Semua Hak Cipta Dilindungi.</p>
+  </footer>
+
+  <script>
+    const tombolMode = document.querySelector("#tombol-mode");
+    tombolMode.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+
+      const isDark = document.body.classList.contains("dark-mode");
+      tombolMode.setAttribute("aria-pressed", String(isDark));
+      tombolMode.textContent = isDark ? "Dark Mode" : "Light Mode";
+    });
+  </script>
+</body>
+</html>
